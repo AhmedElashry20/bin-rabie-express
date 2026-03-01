@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بن ربعي أكسبرس | BIN RABIE EXPRESS - للتخزين والطرود</title>
+    <meta name="description" content="بن ربعي أكسبرس للخدمات اللوجستية والتخزين والطرود - شريكك الموثوق في المملكة العربية السعودية">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <i class="fas fa-cube"></i>
+            </div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#home" class="nav-logo">
+                <div class="logo-icon">
+                    <i class="fas fa-cube"></i>
+                    <div class="logo-speed-lines">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+                <div class="logo-text">
+                    <strong>BIN RABIE EXPRESS</strong>
+                    <small>Storage and Parcels Services</small>
+                </div>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="#about" class="nav-link" data-ar="من نحن" data-en="About">من نحن</a></li>
+                <li><a href="#services" class="nav-link" data-ar="خدماتنا" data-en="Services">خدماتنا</a></li>
+                <li><a href="#why-us" class="nav-link" data-ar="لماذا نحن" data-en="Why Us">لماذا نحن</a></li>
+                <li><a href="#fleet" class="nav-link" data-ar="أسطولنا" data-en="Our Fleet">أسطولنا</a></li>
+                <li><a href="#contact" class="nav-link" data-ar="اتصل بنا" data-en="Contact">اتصل بنا</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="lang-toggle" id="langToggle" aria-label="Toggle Language">
+                    <span>EN</span>
+                </button>
+                <a href="tel:+966561950581" class="nav-cta" data-ar="اتصل الآن" data-en="Call Now">
+                    <i class="fas fa-phone"></i>
+                    <span>اتصل الآن</span>
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-particles" id="heroParticles"></div>
+            <div class="hero-gradient"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge reveal-up" data-ar="شريكك الموثوق في الخدمات اللوجستية" data-en="Your Trusted Logistics Partner">
+                    <i class="fas fa-star"></i>
+                    شريكك الموثوق في الخدمات اللوجستية
+                </div>
+                <h1 class="hero-title reveal-up" data-delay="200">
+                    <span class="hero-title-line" data-ar="بن ربعي أكسبرس" data-en="BIN RABIE EXPRESS">بن ربعي أكسبرس</span>
+                    <span class="hero-title-sub" data-ar="للتخزين والطرود" data-en="Storage & Parcels Services">للتخزين والطرود</span>
+                </h1>
+                <p class="hero-desc reveal-up" data-delay="400" data-ar="شركة بن ربعي إكسبرس للخدمات اللوجستية هنا لمساعدة عملك على الازدهار، بتقديم أفضل الخدمات في مجال الشحن والخدمات اللوجستية والتخزين" data-en="Bin Rabie Express Logistics is here to help your business thrive, by providing the best services in shipping, logistics, and storage">
+                    شركة بن ربعي إكسبرس للخدمات اللوجستية هنا لمساعدة عملك على الازدهار، بتقديم أفضل الخدمات في مجال الشحن والخدمات اللوجستية والتخزين
+                </p>
+                <div class="hero-actions reveal-up" data-delay="600">
+                    <a href="#services" class="btn btn-primary">
+                        <span data-ar="استكشف خدماتنا" data-en="Explore Services">استكشف خدماتنا</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <span data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</span>
+                    </a>
+                </div>
+                <div class="hero-stats reveal-up" data-delay="800">
+                    <div class="hero-stat">
+                        <span class="hero-stat-number" data-count="396">0</span><span class="hero-stat-plus">+</span>
+                        <span class="hero-stat-label" data-ar="مركبة في الأسطول" data-en="Fleet Vehicles">مركبة في الأسطول</span>
+                    </div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number" data-count="7">0</span>
+                        <span class="hero-stat-label" data-ar="خدمات متنوعة" data-en="Diverse Services">خدمات متنوعة</span>
+                    </div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number" data-count="100">0</span><span class="hero-stat-plus">%</span>
+                        <span class="hero-stat-label" data-ar="تغطية المملكة" data-en="Kingdom Coverage">تغطية المملكة</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#about"><i class="fas fa-chevron-down"></i></a>
+        </div>
+        <div class="hero-shape hero-shape-1"></div>
+        <div class="hero-shape hero-shape-2"></div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag" data-ar="نبذة عنا" data-en="About Us">نبذة عنا</span>
+                <h2 class="section-title" data-ar="من نحن" data-en="Who We Are">من نحن</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-image reveal-right">
+                    <div class="about-img-wrapper">
+                        <div class="about-img-placeholder">
+                            <i class="fas fa-truck-moving"></i>
+                        </div>
+                        <div class="about-img-badge">
+                            <span class="about-badge-text" data-ar="مجموعة بن ربعي القابضة" data-en="Bin Rabie Holding Group">مجموعة بن ربعي القابضة</span>
+                        </div>
+                    </div>
+                    <div class="about-experience">
+                        <div class="about-exp-icon"><i class="fas fa-award"></i></div>
+                        <div>
+                            <strong data-ar="رؤية 2030" data-en="Vision 2030">رؤية 2030</strong>
+                            <span data-ar="نساهم في تحقيقها" data-en="We contribute to achieving it">نساهم في تحقيقها</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content reveal-left">
+                    <h3 data-ar="بن ربعي أكسبرس للخدمات اللوجستية" data-en="Bin Rabie Express Logistics Services">بن ربعي أكسبرس للخدمات اللوجستية</h3>
+                    <p class="about-lead" data-ar="مع التزايد الشديد في المنافسة كل يوم، من المهم للغاية أن يكون لدى الشركات شريك موثوق به في مجال الخدمات اللوجستية يلبي جميع احتياجاتها، وخاصة عندما يتعلق الأمر بالنقل والتوصيل الذي يعد أحد الدعائم الاقتصادية للدول." data-en="With increasing competition every day, it is crucial for companies to have a trusted logistics partner that meets all their needs, especially when it comes to transportation and delivery, which is one of the economic pillars of nations.">
+                        مع التزايد الشديد في المنافسة كل يوم، من المهم للغاية أن يكون لدى الشركات شريك موثوق به في مجال الخدمات اللوجستية يلبي جميع احتياجاتها، وخاصة عندما يتعلق الأمر بالنقل والتوصيل الذي يعد أحد الدعائم الاقتصادية للدول.
+                    </p>
+                    <p data-ar="بدأت شركة بن ربعي اكسبرس للخدمات اللوجستية بهدف المساهمة في تطوير صناعة النقل البري بالمملكة العربية السعودية، وتشتهر بخدماتها الممتازة. وهي أحد شركات مجموعة بن ربعي القابضة." data-en="Bin Rabie Express started with the goal of contributing to the development of the land transportation industry in Saudi Arabia, and is renowned for its excellent services. It is part of Bin Rabie Holding Group.">
+                        بدأت شركة بن ربعي اكسبرس للخدمات اللوجستية بهدف المساهمة في تطوير صناعة النقل البري بالمملكة العربية السعودية، وتشتهر بخدماتها الممتازة. وهي أحد شركات مجموعة بن ربعي القابضة.
+                    </p>
+                    <p data-ar="فريقنا المتخصص يجعل شركتنا رائدة في مجال تقديم الحلول لتلبية احتياجات عملائنا في مجموعة متنوعة من القطاعات، وذلك لتحقيق الطموحات العالية لهذا القطاع الشرياني." data-en="Our specialized team makes our company a leader in providing solutions to meet our clients' needs across various sectors, achieving high ambitions for this vital sector.">
+                        فريقنا المتخصص يجعل شركتنا رائدة في مجال تقديم الحلول لتلبية احتياجات عملائنا في مجموعة متنوعة من القطاعات، وذلك لتحقيق الطموحات العالية لهذا القطاع الشرياني.
+                    </p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span data-ar="تغطية كافة أنحاء المملكة" data-en="Covering all parts of the Kingdom">تغطية كافة أنحاء المملكة</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span data-ar="خطط توسع وانتشار مستمرة" data-en="Continuous expansion plans">خطط توسع وانتشار مستمرة</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span data-ar="أسطول مجهز بأجهزة التتبع" data-en="Fleet equipped with tracking devices">أسطول مجهز بأجهزة التتبع</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span data-ar="سائقين ذوو كفاءة عالية" data-en="Highly skilled drivers">سائقين ذوو كفاءة عالية</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision, Mission, Message -->
+    <section class="vmm" id="vmm">
+        <div class="container">
+            <div class="vmm-grid">
+                <div class="vmm-card reveal-up" data-delay="0">
+                    <div class="vmm-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3 data-ar="مهمتنا" data-en="Our Mission">مهمتنا</h3>
+                    <p data-ar="تكمن مهمتنا الرئيسية في تحمّل كل المسؤولية فيما يتعلق بالخدمات اللوجستية والسماح لعملائنا بالتركيز على أعمالهم اليومية. تمتلك الشركة أسطولاً كبيراً من الشاحنات المزودة بأجهزة التتبع لنقل البضائع بين مدن المملكة بأعلى معايير السرعة والجودة." data-en="Our core mission is to take full responsibility for logistics services, allowing our clients to focus on their daily business. The company owns a large fleet of trucks equipped with tracking devices to transport goods between cities with the highest standards of speed and quality.">
+                        تكمن مهمتنا الرئيسية في تحمّل كل المسؤولية فيما يتعلق بالخدمات اللوجستية والسماح لعملائنا بالتركيز على أعمالهم اليومية. تمتلك الشركة أسطولاً كبيراً من الشاحنات المزودة بأجهزة التتبع لنقل البضائع بين مدن المملكة بأعلى معايير السرعة والجودة.
+                    </p>
+                </div>
+                <div class="vmm-card vmm-card-highlight reveal-up" data-delay="200">
+                    <div class="vmm-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3 data-ar="الرؤية" data-en="Our Vision">الرؤية</h3>
+                    <p data-ar="أن نكون المشغّل اللوجستي الرائد المتخصص في هذا المجال ونسعى دائماً لأن نكون شريكاً جيداً في المجتمعات التي نعمل فيها، ونقوم باستمرار بتحديث التكنولوجيا التي ستسمح لنا بتقديم أفضل خدمة لعملائنا." data-en="To be the leading logistics operator specialized in this field, always striving to be a good partner in the communities we work in, and continuously updating technology to provide the best service to our clients.">
+                        أن نكون المشغّل اللوجستي الرائد المتخصص في هذا المجال ونسعى دائماً لأن نكون شريكاً جيداً في المجتمعات التي نعمل فيها، ونقوم باستمرار بتحديث التكنولوجيا التي ستسمح لنا بتقديم أفضل خدمة لعملائنا.
+                    </p>
+                </div>
+                <div class="vmm-card reveal-up" data-delay="400">
+                    <div class="vmm-icon">
+                        <i class="fas fa-paper-plane"></i>
+                    </div>
+                    <h3 data-ar="الرسالة" data-en="Our Message">الرسالة</h3>
+                    <p data-ar="دعم الاقتصاد الوطني من خلال جعل شركتنا رائدة على مستوى المملكة العربية السعودية أولاً وتنافس الشركات العالمية في تقديم الخدمات والحلول اللوجستية بمعايير وأدوات عصرية تتوافق مع التطور التقني العالمي لنحقق رؤية المملكة 2030." data-en="Supporting the national economy by making our company a leader in Saudi Arabia, competing with global companies in providing logistics services with modern standards aligned with global technical development to achieve Vision 2030.">
+                        دعم الاقتصاد الوطني من خلال جعل شركتنا رائدة على مستوى المملكة العربية السعودية أولاً وتنافس الشركات العالمية في تقديم الخدمات والحلول اللوجستية بمعايير وأدوات عصرية تتوافق مع التطور التقني العالمي لنحقق رؤية المملكة 2030.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag" data-ar="ماذا نقدم" data-en="What We Offer">ماذا نقدم</span>
+                <h2 class="section-title" data-ar="خدماتنا" data-en="Our Services">خدماتنا</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <!-- Delivery Services -->
+            <div class="services-category reveal-up">
+                <div class="services-category-header">
+                    <div class="services-category-icon"><i class="fas fa-shipping-fast"></i></div>
+                    <h3 data-ar="خدمات التوصيل والنقل" data-en="Delivery & Transport Services">خدمات التوصيل والنقل</h3>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card reveal-up" data-delay="0">
+                        <div class="service-card-icon">
+                            <i class="fas fa-box"></i>
+                        </div>
+                        <h4 data-ar="توصيل الطرود المحلية" data-en="Local Parcel Delivery">توصيل الطرود المحلية</h4>
+                        <p data-ar="نقل سريع وآمن داخل المملكة لضمان وصول الطرود في الوقت المحدد" data-en="Fast and safe transport within the Kingdom to ensure timely parcel delivery">نقل سريع وآمن داخل المملكة لضمان وصول الطرود في الوقت المحدد</p>
+                    </div>
+                    <div class="service-card reveal-up" data-delay="100">
+                        <div class="service-card-icon">
+                            <i class="fas fa-globe-americas"></i>
+                        </div>
+                        <h4 data-ar="توصيل الطرود الدولية" data-en="International Parcel Delivery">توصيل الطرود الدولية</h4>
+                        <p data-ar="شبكة لوجستية عالمية تتيح شحن الطرود بكفاءة إلى أي وجهة دولية" data-en="Global logistics network enabling efficient parcel shipping to any international destination">شبكة لوجستية عالمية تتيح شحن الطرود بكفاءة إلى أي وجهة دولية</p>
+                    </div>
+                    <div class="service-card reveal-up" data-delay="200">
+                        <div class="service-card-icon">
+                            <i class="fas fa-envelope-open-text"></i>
+                        </div>
+                        <h4 data-ar="توصيل الطرود البريدية" data-en="Postal Parcel Delivery">توصيل الطرود البريدية</h4>
+                        <p data-ar="خدمة بريدية موثوقة تلبي احتياجات الأفراد والشركات بسرعة ودقة" data-en="Reliable postal service meeting individual and corporate needs with speed and precision">خدمة بريدية موثوقة تلبي احتياجات الأفراد والشركات بسرعة ودقة</p>
+                    </div>
+                    <div class="service-card reveal-up" data-delay="300">
+                        <div class="service-card-icon">
+                            <i class="fas fa-snowflake"></i>
+                        </div>
+                        <h4 data-ar="نقل مبرّد دواكر" data-en="Refrigerated Transport">نقل مبرّد دواكر</h4>
+                        <p data-ar="حفظ المنتجات في بيئة مبردة لضمان جودتها خلال عملية النقل" data-en="Preserving products in a cooled environment to ensure quality during transport">حفظ المنتجات في بيئة مبردة لضمان جودتها خلال عملية النقل</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Storage Services -->
+            <div class="services-category reveal-up">
+                <div class="services-category-header">
+                    <div class="services-category-icon"><i class="fas fa-warehouse"></i></div>
+                    <h3 data-ar="خدمات التخزين" data-en="Storage Services">خدمات التخزين</h3>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card reveal-up" data-delay="0">
+                        <div class="service-card-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h4 data-ar="مستودعات تخزين عادية" data-en="Regular Storage Warehouses">مستودعات تخزين عادية</h4>
+                        <p data-ar="مساحات تخزين واسعة في جميع أنحاء المملكة" data-en="Spacious storage areas across all parts of the Kingdom">مساحات تخزين واسعة في جميع أنحاء المملكة</p>
+                    </div>
+                    <div class="service-card reveal-up" data-delay="100">
+                        <div class="service-card-icon">
+                            <i class="fas fa-temperature-low"></i>
+                        </div>
+                        <h4 data-ar="مستودعات تخزين مبردة" data-en="Refrigerated Storage">مستودعات تخزين مبردة</h4>
+                        <p data-ar="مستودعات تخزين مبردة ومجهزة للمواد ذات درجات التخزين المنخفضة والأدوية" data-en="Refrigerated warehouses equipped for materials requiring low storage temperatures and medicines">مستودعات تخزين مبردة ومجهزة للمواد ذات درجات التخزين المنخفضة والأدوية</p>
+                    </div>
+                    <div class="service-card reveal-up" data-delay="200">
+                        <div class="service-card-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h4 data-ar="مستودعات آلية مؤتمتة" data-en="Automated Warehouses">مستودعات آلية مؤتمتة</h4>
+                        <p data-ar="مستودعات ذكية مجهزة بأحدث التقنيات والروبوتات" data-en="Smart warehouses equipped with the latest technologies and robotics">مستودعات ذكية مجهزة بأحدث التقنيات والروبوتات</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us" id="why-us">
+        <div class="why-us-bg"></div>
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag section-tag-light" data-ar="مميزاتنا" data-en="Our Advantages">مميزاتنا</span>
+                <h2 class="section-title section-title-light" data-ar="لماذا بن ربعي أكسبرس" data-en="Why BIN RABIE EXPRESS">لماذا بن ربعي أكسبرس</h2>
+                <div class="section-line section-line-light"></div>
+            </div>
+            <div class="why-us-grid">
+                <div class="why-card reveal-up" data-delay="0">
+                    <div class="why-card-number">01</div>
+                    <div class="why-card-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h4 data-ar="التأمين على البضائع" data-en="Goods Insurance">التأمين على البضائع</h4>
+                    <p data-ar="حماية شاملة لبضائعك أثناء النقل والتخزين" data-en="Comprehensive protection for your goods during transport and storage">حماية شاملة لبضائعك أثناء النقل والتخزين</p>
+                </div>
+                <div class="why-card reveal-up" data-delay="100">
+                    <div class="why-card-number">02</div>
+                    <div class="why-card-icon"><i class="fas fa-users"></i></div>
+                    <h4 data-ar="فريق عمل مدرب واحترافي" data-en="Professional Trained Team">فريق عمل مدرب واحترافي</h4>
+                    <p data-ar="كوادر مؤهلة ومدربة على أعلى المستويات" data-en="Qualified personnel trained at the highest levels">كوادر مؤهلة ومدربة على أعلى المستويات</p>
+                </div>
+                <div class="why-card reveal-up" data-delay="200">
+                    <div class="why-card-number">03</div>
+                    <div class="why-card-icon"><i class="fas fa-map-marked-alt"></i></div>
+                    <h4 data-ar="خدمة تتبع الشحنات" data-en="Shipment Tracking">خدمة تتبع الشحنات</h4>
+                    <p data-ar="تتبع شحناتك لحظة بلحظة عبر أحدث الأنظمة" data-en="Track your shipments in real-time with the latest systems">تتبع شحناتك لحظة بلحظة عبر أحدث الأنظمة</p>
+                </div>
+                <div class="why-card reveal-up" data-delay="300">
+                    <div class="why-card-number">04</div>
+                    <div class="why-card-icon"><i class="fas fa-box-open"></i></div>
+                    <h4 data-ar="الحفاظ على الشحنات" data-en="Shipment Preservation">الحفاظ على الشحنات</h4>
+                    <p data-ar="ضمان وصول شحناتك بحالة ممتازة" data-en="Ensuring your shipments arrive in excellent condition">ضمان وصول شحناتك بحالة ممتازة</p>
+                </div>
+                <div class="why-card reveal-up" data-delay="400">
+                    <div class="why-card-number">05</div>
+                    <div class="why-card-icon"><i class="fas fa-warehouse"></i></div>
+                    <h4 data-ar="تخزين باحترافية وجودة عالية" data-en="Professional High-Quality Storage">تخزين باحترافية وجودة عالية</h4>
+                    <p data-ar="مستودعات مجهزة بأحدث المعايير العالمية" data-en="Warehouses equipped with the latest global standards">مستودعات مجهزة بأحدث المعايير العالمية</p>
+                </div>
+                <div class="why-card reveal-up" data-delay="500">
+                    <div class="why-card-number">06</div>
+                    <div class="why-card-icon"><i class="fas fa-bolt"></i></div>
+                    <h4 data-ar="التوصيل في وقت قياسي" data-en="Record-Time Delivery">التوصيل في وقت قياسي</h4>
+                    <p data-ar="سرعة في التوصيل مع الحفاظ على الجودة" data-en="Speed in delivery while maintaining quality">سرعة في التوصيل مع الحفاظ على الجودة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fleet Section -->
+    <section class="fleet" id="fleet">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag" data-ar="قوتنا" data-en="Our Strength">قوتنا</span>
+                <h2 class="section-title" data-ar="أسطولنا" data-en="Our Fleet">أسطولنا</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="fleet-grid">
+                <!-- Heavy Trucks -->
+                <div class="fleet-category reveal-up">
+                    <div class="fleet-category-header">
+                        <i class="fas fa-truck"></i>
+                        <h3 data-ar="شاحنات نقل ثقيل" data-en="Heavy Transport Trucks">شاحنات نقل ثقيل</h3>
+                    </div>
+                    <div class="fleet-items">
+                        <div class="fleet-item">
+                            <div class="fleet-item-info">
+                                <span class="fleet-item-name" data-ar="ايسوزو دينا 4 طن" data-en="Isuzu 4-ton">ايسوزو دينا 4 طن</span>
+                                <span class="fleet-item-name-en">Isuzu 4-ton</span>
+                            </div>
+                            <div class="fleet-item-count" data-count="23">23</div>
+                        </div>
+                        <div class="fleet-item">
+                            <div class="fleet-item-info">
+                                <span class="fleet-item-name" data-ar="ايسوزو دينا 5 طن" data-en="Isuzu 5-ton">ايسوزو دينا 5 طن</span>
+                                <span class="fleet-item-name-en">Isuzu 5-ton</span>
+                            </div>
+                            <div class="fleet-item-count" data-count="40">40</div>
+                        </div>
+                        <div class="fleet-item">
+                            <div class="fleet-item-info">
+                                <span class="fleet-item-name" data-ar="ايسوزو دينا 6 طن" data-en="Isuzu 6-ton">ايسوزو دينا 6 طن</span>
+                                <span class="fleet-item-name-en">Isuzu 6-ton</span>
+                            </div>
+                            <div class="fleet-item-count" data-count="12">12</div>
+                        </div>
+                        <div class="fleet-item">
+                            <div class="fleet-item-info">
+                                <span class="fleet-item-name" data-ar="شاحنة لوري 9 طن" data-en="9-ton Lorry/Truck">شاحنة لوري 9 طن</span>
+                                <span class="fleet-item-name-en">9-ton lorry/truck</span>
+                            </div>
+                            <div class="fleet-item-count" data-count="10">10</div>
+                        </div>
+                        <div class="fleet-item">
+                            <div class="fleet-item-info">
+                                <span class="fleet-item-name" data-ar="شاحنة ساني ترك برادة" data-en="Refrigerated SANY Truck">شاحنة ساني ترك برادة</span>
+                                <span class="fleet-item-name-en">Refrigerated SANY truck</span>
+                            </div>
+                            <div class="fleet-item-count" data-count="6">6</div>
+                        </div>
+                        <div class="fleet-item">
+                            <div class="fleet-item-info">
+                                <span class="fleet-item-name" data-ar="شاحنة ساني ترك سطحة" data-en="Flatbed SANY Truck">شاحنة ساني ترك سطحة</span>
+                                <span class="fleet-item-name-en">Flatbed SANY truck</span>
+                            </div>
+                            <div class="fleet-item-count" data-count="15">15</div>
+                        </div>
+                    </div>
+                    <div class="fleet-total">
+                        <span data-ar="الإجمالي" data-en="Total">الإجمالي</span>
+                        <strong>106</strong>
+                    </div>
+                </div>
+
+                <!-- Delivery Vehicles -->
+                <div class="fleet-category reveal-up" data-delay="200">
+                    <div class="fleet-category-header">
+                        <i class="fas fa-shuttle-van"></i>
+                        <h3 data-ar="شاحنات توصيل طرود" data-en="Parcel Delivery Vehicles">شاحنات توصيل طرود</h3>
+                    </div>
+                    <div class="fleet-items">
+                        <div class="fleet-item">
+                            <div class="fleet-item-info">
+                                <span class="fleet-item-name" data-ar="دواكر رينو" data-en="Renault Dokker">دواكر رينو</span>
+                                <span class="fleet-item-name-en">Renault Dokker</span>
+                            </div>
+                            <div class="fleet-item-count" data-count="90">90</div>
+                        </div>
+                        <div class="fleet-item">
+                            <div class="fleet-item-info">
+                                <span class="fleet-item-name" data-ar="هايس تايوتا" data-en="Toyota HiAce">هايس تايوتا</span>
+                                <span class="fleet-item-name-en">Toyota HiAce</span>
+                            </div>
+                            <div class="fleet-item-count" data-count="106">106</div>
+                        </div>
+                    </div>
+                    <div class="fleet-total">
+                        <span data-ar="الإجمالي" data-en="Total">الإجمالي</span>
+                        <strong>196</strong>
+                    </div>
+                    <!-- Fleet Summary -->
+                    <div class="fleet-summary">
+                        <div class="fleet-summary-item">
+                            <i class="fas fa-truck-moving"></i>
+                            <div>
+                                <strong data-count="396">396</strong>
+                                <span data-ar="إجمالي المركبات" data-en="Total Vehicles">إجمالي المركبات</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag" data-ar="تواصل معنا" data-en="Get In Touch">تواصل معنا</span>
+                <h2 class="section-title" data-ar="اتصل بنا" data-en="Contact Us">اتصل بنا</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info reveal-right">
+                    <div class="contact-info-card">
+                        <h3 data-ar="معلومات التواصل" data-en="Contact Information">معلومات التواصل</h3>
+                        <p data-ar="نحن هنا لخدمتكم. لا تترددوا في التواصل معنا" data-en="We are here to serve you. Don't hesitate to contact us">نحن هنا لخدمتكم. لا تترددوا في التواصل معنا</p>
+                        <div class="contact-details">
+                            <div class="contact-detail">
+                                <div class="contact-detail-icon"><i class="fas fa-phone-alt"></i></div>
+                                <div>
+                                    <strong data-ar="الهاتف" data-en="Phone">الهاتف</strong>
+                                    <a href="tel:+966561950581" dir="ltr">+966 56 195 0581</a>
+                                </div>
+                            </div>
+                            <div class="contact-detail">
+                                <div class="contact-detail-icon"><i class="fas fa-envelope"></i></div>
+                                <div>
+                                    <strong data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</strong>
+                                    <a href="mailto:info@binrabie.sa">info@binrabie.sa</a>
+                                </div>
+                            </div>
+                            <div class="contact-detail">
+                                <div class="contact-detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                <div>
+                                    <strong data-ar="العنوان" data-en="Address">العنوان</strong>
+                                    <span data-ar="المملكة العربية السعودية - جدة" data-en="Kingdom of Saudi Arabia - Jeddah">المملكة العربية السعودية - جدة</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-social">
+                            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper reveal-left">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="name" required placeholder=" ">
+                                <label for="name" data-ar="الاسم الكامل" data-en="Full Name">الاسم الكامل</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="phone" required placeholder=" " dir="ltr">
+                                <label for="phone" data-ar="رقم الهاتف" data-en="Phone Number">رقم الهاتف</label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required placeholder=" " dir="ltr">
+                            <label for="email" data-ar="البريد الإلكتروني" data-en="Email Address">البريد الإلكتروني</label>
+                        </div>
+                        <div class="form-group">
+                            <select id="service" required>
+                                <option value="" disabled selected data-ar="اختر الخدمة" data-en="Select Service">اختر الخدمة</option>
+                                <option value="local" data-ar="توصيل محلي" data-en="Local Delivery">توصيل محلي</option>
+                                <option value="international" data-ar="توصيل دولي" data-en="International Delivery">توصيل دولي</option>
+                                <option value="storage" data-ar="تخزين" data-en="Storage">تخزين</option>
+                                <option value="refrigerated" data-ar="نقل مبرد" data-en="Refrigerated Transport">نقل مبرد</option>
+                                <option value="other" data-ar="أخرى" data-en="Other">أخرى</option>
+                            </select>
+                            <label for="service" class="select-label" data-ar="الخدمة المطلوبة" data-en="Required Service">الخدمة المطلوبة</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" required placeholder=" "></textarea>
+                            <label for="message" data-ar="رسالتك" data-en="Your Message">رسالتك</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span data-ar="إرسال الرسالة" data-en="Send Message">إرسال الرسالة</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-about">
+                        <div class="footer-logo">
+                            <div class="logo-icon">
+                                <i class="fas fa-cube"></i>
+                            </div>
+                            <div class="logo-text">
+                                <strong>BIN RABIE EXPRESS</strong>
+                                <small>Storage and Parcels Services</small>
+                            </div>
+                        </div>
+                        <p data-ar="شركة بن ربعي أكسبرس للخدمات اللوجستية - شريكك الموثوق في التخزين والنقل والطرود في المملكة العربية السعودية" data-en="Bin Rabie Express Logistics - Your trusted partner in storage, transport, and parcels in Saudi Arabia">
+                            شركة بن ربعي أكسبرس للخدمات اللوجستية - شريكك الموثوق في التخزين والنقل والطرود في المملكة العربية السعودية
+                        </p>
+                        <div class="footer-social">
+                            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-links">
+                        <h4 data-ar="روابط سريعة" data-en="Quick Links">روابط سريعة</h4>
+                        <ul>
+                            <li><a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                            <li><a href="#about" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                            <li><a href="#services" data-ar="خدماتنا" data-en="Our Services">خدماتنا</a></li>
+                            <li><a href="#why-us" data-ar="لماذا نحن" data-en="Why Us">لماذا نحن</a></li>
+                            <li><a href="#fleet" data-ar="أسطولنا" data-en="Our Fleet">أسطولنا</a></li>
+                            <li><a href="#contact" data-ar="اتصل بنا" data-en="Contact">اتصل بنا</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h4 data-ar="خدماتنا" data-en="Our Services">خدماتنا</h4>
+                        <ul>
+                            <li><a href="#services" data-ar="توصيل محلي" data-en="Local Delivery">توصيل محلي</a></li>
+                            <li><a href="#services" data-ar="توصيل دولي" data-en="International Delivery">توصيل دولي</a></li>
+                            <li><a href="#services" data-ar="توصيل بريدي" data-en="Postal Delivery">توصيل بريدي</a></li>
+                            <li><a href="#services" data-ar="نقل مبرد" data-en="Refrigerated Transport">نقل مبرد</a></li>
+                            <li><a href="#services" data-ar="تخزين عادي" data-en="Regular Storage">تخزين عادي</a></li>
+                            <li><a href="#services" data-ar="تخزين مبرد" data-en="Cold Storage">تخزين مبرد</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-contact">
+                        <h4 data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</h4>
+                        <ul>
+                            <li>
+                                <i class="fas fa-phone-alt"></i>
+                                <a href="tel:+966561950581" dir="ltr">+966 56 195 0581</a>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i>
+                                <a href="mailto:info@binrabie.sa">info@binrabie.sa</a>
+                            </li>
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span data-ar="المملكة العربية السعودية - جدة" data-en="Saudi Arabia - Jeddah">المملكة العربية السعودية - جدة</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2024 <strong>BIN RABIE EXPRESS</strong>. <span data-ar="جميع الحقوق محفوظة" data-en="All Rights Reserved">جميع الحقوق محفوظة</span>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/966561950581" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
